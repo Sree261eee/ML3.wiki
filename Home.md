@@ -47,3 +47,7 @@ In this task, we are taking accuracy and loss from history object , and also che
 
 ![](https://github.com/Sree261eee/ML3/blob/main/screenshot/8.JPG)
 
+
+
+Here attaching the video link : https://youtu.be/NF69jv-esNk
+
